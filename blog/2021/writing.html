@@ -6,24 +6,24 @@
 <meta content="Roy Keyes" name="author"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 
-<link href="/data/stylesheets/site.css" rel="stylesheet"/><link href="/blog/rss.xml" rel="alternate" title="Roy Keyes — Writing" type="application/rss+xml"/></head>
+<link href="../../data/stylesheets/site.css" rel="stylesheet"/><link href="../rss.xml" rel="alternate" title="Roy Keyes — Writing" type="application/rss+xml"/></head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
   <header class="site-header">
-    <a class="site-name" href="/">Roy Keyes<span>roycoding</span></a>
-    <nav aria-label="Main navigation"><a href="/#featured">Books &amp; benchmark</a><a href="/blog/" aria-current="page">Writing</a><a href="/data/">Projects</a></nav>
+    <a class="site-name" href="../../index.html">Roy Keyes<span>roycoding</span></a>
+    <nav aria-label="Main navigation"><a href="../../index.html#featured">Books &amp; benchmark</a><a href="../index.html" aria-current="page">Writing</a><a href="../../data/index.html">Projects</a></nav>
   </header>
 <main id="content" class="prose">
 
 <h1 id="how-i-wrote-my-book---the-technical-details">How I wrote my book - the technical details</h1>
-<p><strong><a href="/">Roy Keyes</a></strong></p>
+<p><strong><a href="../../index.html">Roy Keyes</a></strong></p>
 <blockquote>
-<p><em>18 Aug 2021</em> - This is a post on my <a href="/blog">blog</a>. Get the <a href="/blog/rss.xml">RSS feed</a>!</p>
+<p><em>18 Aug 2021</em> - This is a post on my <a href="../index.html">blog</a>. Get the <a href="../rss.xml">RSS feed</a>!</p>
 </blockquote>
-<p><img alt="writing hand" src="/blog/2021/images/writing-hand.jpg"/></p>
+<p><img alt="writing hand" src="images/writing-hand.jpg"/></p>
 <p>I recently released a book called <a href="http://dshiring.com">Hiring Data Scientists and Machine Learning Engineers</a>. I self-published the book via a platform called <a href="https://leanpub.com">Leanpub</a>. This post is about how I actually did my writing, primarily the technical details of my setup and workflow.</p>
 <h2 id="lets-say-youve-decided-to-self-publish-a-book">Let's say you've decided to self-publish a book...</h2>
-<p>When I decided to actually write a book, my main criteria was being able to create and distribute something high quality with the least amount of effort, while retaining a lot of control over the final product. As mentioned in my early blog post that talked about my <a href="/blog/2021/book.html">motivation for writing the book</a>, I came across Leanpub because a friend had published a <a href="http://fizzbuzzbook.com/">book</a> there.</p>
+<p>When I decided to actually write a book, my main criteria was being able to create and distribute something high quality with the least amount of effort, while retaining a lot of control over the final product. As mentioned in my early blog post that talked about my <a href="book.html">motivation for writing the book</a>, I came across Leanpub because a friend had published a <a href="http://fizzbuzzbook.com/">book</a> there.</p>
 <h3 id="why-leanpub-in-particular">Why Leanpub in particular?</h3>
 <p>In the era of social media, blogs, podcasts, and streaming video creators can essentially deliver directly to their audiences. Similarly, self-publishing is not only easier than ever, but also just makes sense for a lot of people. This is the age of fast turnaround and disintermediation, which is just a fancy term for removing the middle man (and usually replacing them with a "platform").</p>
 <p>But why Leanpub? There are a lot of choices for self-publishing a book these days. I chose Leanpub for a few specific reasons:</p>
@@ -47,7 +47,7 @@
 <h2 id="writing-on-a-6-screen">Writing on a 6" screen</h2>
 <p>At some point while writing my book, it occurred to me that I could probably write directly on my phone. This is probably viewed as masochistic by many, but it seemed like a fun thing to try "because it was there".</p>
 <p>To get this to work I installed an app called <a href="https://termux.com/">Termux</a>, which is a terminal emulator and Linux environment for Android, available via F-Droid, an Android app store with only open source apps. Termux allows you to install and run a lot of the programs that Linux/Unix users expect to be able to run from the command line, including git.</p>
-<p><img alt="Termux" src="/blog/2021/images/termux.png"/></p>
+<p><img alt="Termux" src="images/termux.png"/></p>
 <p>Next up I installed git and ssh via the Termux package manager:</p>
 <blockquote>
 <p>pkg install git</p>
@@ -62,7 +62,7 @@
 <li>Push the changes to Github.</li>
 </ol>
 <p>As you might imagine, long-form writing on a virtual phone keyboard is not the funnest way to write. The nice thing about a phone is that they tend to handle voice typing well. While I did that some, I prefer to type when writing. Fortunately the keyboard that I normally use is very small and designed with portability in mind: the <a href="https://shop.keyboard.io/products/keyboardio-atreus">Keyboardio Atreus</a>. The Atreus is a small, split, columnar layout, mechanical keyboard. Yes, you need to be a keyboard geek to use the Atreus, but look, you've read this far for a reason.</p>
-<p><img alt="Keyboardio Atreus" src="/blog/2021/images/atreus.jpg" title="The Keyboardio Atreus (not my hands)"/></p>
+<p><img alt="Keyboardio Atreus" src="images/atreus.jpg" title="The Keyboardio Atreus (not my hands)"/></p>
 <p>So aside from small edits, I did most writing on my phone with the same keyboard I used the rest of the time on my computer.</p>
 <h2 id="what-might-be-improved">What might be improved</h2>
 <p>Overall I've been happy with the choices I made and the process, but it was certainly not without room for improvement.</p>
@@ -74,6 +74,6 @@
 <p>And don't forget to check out my hiring book at <a href="http://dshiring.com">dshiring.com</a>.</p>
 
 </main>
-  <footer class="site-footer"><span>Roy Keyes · Houston, USA</span><nav aria-label="Elsewhere"><a href="mailto:roy@roycoding.com">Email</a><a href="https://github.com/roycoding">GitHub</a><a rel="me" href="https://sigmoid.social/@roycoding">Mastodon</a><a href="https://twitter.com/roycoding">Twitter</a><a href="/blog/rss.xml">RSS</a></nav></footer>
+  <footer class="site-footer"><span>Roy Keyes · Houston, USA</span><nav aria-label="Elsewhere"><a href="mailto:roy@roycoding.com">Email</a><a href="https://github.com/roycoding">GitHub</a><a rel="me" href="https://sigmoid.social/@roycoding">Mastodon</a><a href="https://twitter.com/roycoding">Twitter</a><a href="../rss.xml">RSS</a></nav></footer>
 </body>
 </html>

@@ -60,7 +60,7 @@ time, .date { font-size: .8rem; white-space: nowrap; }
 .about p { max-width: 68ch; }
 .rss-note { margin-top: 2rem; padding: 1rem 1.25rem; border-left: 3px solid #b86122; background: #f2f0e9; }
 .rss-note > a { font-size: .95rem; }
-a[href$="/rss.xml"]::before { content: ""; display: inline-block; width: 1em; height: 1em; margin-right: .35em; vertical-align: -.12em; background: url("../images/rss.svg") center / contain no-repeat; }
+a[href$="rss.xml"]::before { content: ""; display: inline-block; width: 1em; height: 1em; margin-right: .35em; vertical-align: -.12em; background: url("../images/rss.svg") center / contain no-repeat; }
 .rss-note p { max-width: 68ch; color: var(--muted); font-size: .9rem; margin: .5rem 0 0; }
 .site-footer { border-top: 1px solid var(--line); padding-block: 1.7rem 2.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; font-size: .8rem; color: var(--muted); }
 .site-footer nav { gap: 1rem; font-size: .8rem; }
