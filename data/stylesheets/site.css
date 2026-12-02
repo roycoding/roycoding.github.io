@@ -30,7 +30,8 @@ nav { display: flex; flex-wrap: wrap; gap: 1.25rem; font-size: .9rem; }
 nav a[aria-current="page"] { color: var(--ink); text-decoration-thickness: 2px; }
 main > section { padding-block: 2rem 2.25rem; border-bottom: 1px solid var(--line); }
 main > section:last-child { border-bottom: 0; }
-main > .intro { padding-block: 2.75rem 2rem; }
+main > .intro { display: flow-root; padding-block: 2.75rem 2rem; }
+.pixel-desk { float: right; width: 120px; margin: .2rem 0 1rem 2rem; image-rendering: pixelated; }
 .intro p { max-width: 65ch; }
 .homepage-highlight { background: linear-gradient(transparent 66%, var(--lime) 66%, var(--lime) 94%, transparent 94%); }
 .intro-contact { display: flex; flex-wrap: wrap; gap: .7rem; font-size: .9rem; padding-top: .4rem; }
@@ -94,6 +95,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin-block: 2rem; }
   .site-header { align-items: start; gap: 1rem; padding-block: 1.25rem; }
   .site-header nav { gap: .8rem; padding-top: .2rem; }
   main > .intro, .page-intro { padding-top: 2rem; }
+  .pixel-desk { width: 72px; margin-left: 1rem; }
   main > section { padding-block: 1.75rem; }
   .book { grid-template-columns: 90px minmax(0, 1fr); gap: 1rem; }
   .book-cover img { width: 90px; }
@@ -106,7 +108,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin-block: 2rem; }
 @media (max-width: 360px) { .site-header { flex-direction: column; } }
 @media print {
   body { background: white; border-top: 0; }
-  .site-header, .site-footer, .skip-link { display: none; }
+  .site-header, .site-footer, .skip-link, .pixel-desk { display: none; }
   main { width: 100%; }
   a { color: inherit; }
 }
