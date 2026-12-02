@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <title>Roy Keyes — Roy's WWW homepage</title>
+  <desc>A purple pixel-art computer next to Roy Keyes' name, on a cream background with a lime highlight.</desc>
+  <rect width="1200" height="630" fill="#fffdf7"/>
+  <rect width="1200" height="10" fill="#56327e"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="76" y="234" fill="#56327e" font-size="76" font-weight="700" letter-spacing="-3">Roy Keyes</text>
+    <rect x="76" y="292" width="409" height="14" fill="#ceee74"/>
+    <text x="76" y="303" fill="#292333" font-size="38" letter-spacing="-1">Roy's WWW homepage</text>
+    <text x="76" y="368" fill="#62596c" font-size="28">AI, books &amp; code</text>
+  </g>
+  <text x="76" y="523" fill="#263cb1" font-family="Courier New, monospace" font-size="28">roycoding.com</text>
+  <g transform="translate(748 140) scale(4)" shape-rendering="crispEdges">
+    <path xmlns="http://www.w3.org/2000/svg" fill="#32215c" d="M16 4h64v48H16zM8 60h80v12H8zM24 52h48v8H24z" />
+    <path xmlns="http://www.w3.org/2000/svg" fill="#9070c6" d="M20 8h56v40H20zM12 60h72v8H12z" />
+    <path xmlns="http://www.w3.org/2000/svg" fill="#263cb1" d="M24 12h48v28H24z" />
+    <path xmlns="http://www.w3.org/2000/svg" fill="#fffdf7" d="M32 20h4v4h-4zM36 24h4v4h-4zM32 28h4v4h-4zM44 28h16v4H44z" />
+    <path xmlns="http://www.w3.org/2000/svg" fill="#ceee74" d="M64 44h8v4h-8z" />
+    <path xmlns="http://www.w3.org/2000/svg" fill="#32215c" d="M20 60h4v4h-4zM28 60h4v4h-4zM36 60h4v4h-4zM44 60h4v4h-4zM52 60h4v4h-4zM60 60h12v4H60z" />
+  </g>
+</svg>
